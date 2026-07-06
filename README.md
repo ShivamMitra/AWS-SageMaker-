@@ -97,7 +97,7 @@ sklearn_estimator.fit({
 ```
 This will start a managed SageMaker training job where AWS handles infrastructure provisioning, scaling, and execution.
 
-## 📌 Step 3 — Deploy the Model
+## 📌 Step 3 - Deploy the Model
 After training completes, deploy the model as a real-time endpoint:
 
 ```python
@@ -108,7 +108,7 @@ predictor = sklearn_estimator.deploy(
 ```
 You can then send JSON requests for inference.
 
-## 📌 Step 4 — Test the Endpoint
+## 📌 Step 4 - Test the Endpoint
 ```python
 response = predictor.predict({
     "features": [0.2, 1.5, 3.4, ..., 6.7]
