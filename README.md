@@ -66,14 +66,14 @@ This notebook walks through:
 ## 📊 SageMaker Training & Deployment
 Below is a general guide to run your ML training and deploy the model using AWS SageMaker’s managed services.
 
-## 📌 Step 1 — Upload Data to S3
+## 📌 Step 1 - Upload Data to S3
 Upload your training and testing datasets to an S3 bucket:
 ```bash
 aws s3 cp mob_price_classification_train.csv s3://<your-bucket-name>/
 aws s3 cp train-V-1.csv s3://<your-bucket-name>/
 aws s3 cp test-V-1.csv s3://<your-bucket-name>/
 ```
-## 📌 Step 2 — Define SageMaker Training Job
+## 📌 Step 2 - Define SageMaker Training Job
 Use the script.py as your entry point training script, containing training logic. SageMaker Training Jobs will run this script inside a managed container.
 In Python:
 ```python
